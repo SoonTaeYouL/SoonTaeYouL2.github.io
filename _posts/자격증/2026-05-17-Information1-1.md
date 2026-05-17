@@ -1,6 +1,6 @@
 ---
-title: 정보처리기사 Chapter 1-1. 요구 사항 확인
-description: 1과목 - 소프트웨어 설계
+title: 정보처리기사 Chapter 1 - 소프트웨어 설계
+description: 정보처리 기사
 categories: [자격증, 정보처리기사]
 tags: [자격증, 정보처리기사]
 ---
