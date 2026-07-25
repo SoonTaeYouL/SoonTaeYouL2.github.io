@@ -1,4 +1,4 @@
-<!-- markdownlint-disable-next-line -->
+<!-- markdownlint-disable-next-line
 <div align="center">
 
   <!-- markdownlint-disable-next-line -->
@@ -81,4 +81,5 @@ This project is published under [MIT License][license].
 [contributors]: https://github.com/cotes2020/jekyll-theme-chirpy/graphs/contributors
 [lib]: https://github.com/cotes2020/chirpy-static-assets
 [vscode]: https://code.visualstudio.com/
-[jetbrains]: https://www.jetbrains.com/?from=jekyll-theme-chirpy
+[jetbrains]: https://www.jetbrains.com/?from=jekyll-theme-chirpy -->
+### 수정 필요
